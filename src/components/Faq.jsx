@@ -38,6 +38,7 @@ export default function Faq() {
   return (
     <motion.section 
       className="faq"
+      id="faq"
       initial={{ opacity: 0, y: 30 }}
       whileInView={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.6 }}

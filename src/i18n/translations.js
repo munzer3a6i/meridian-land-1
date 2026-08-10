@@ -5,9 +5,9 @@ export const translations = {
     switchLabel: 'English',
     nav: {
       contact: 'تواصل معنا',
-      partners: 'الشركاء',
-      properties: 'العقارات',
+      about: 'من نحن',
       services: 'الخدمات',
+      faq: 'الأسئلة الشائعة',
     },
     hero: {
       title: 'نبني القيمة عقارًا بعد عقار',
@@ -112,11 +112,11 @@ export const translations = {
       eyebrow: 'تواصل معنا',
       heading: 'إحجز استشارتك الان',
       hoursLabel: 'أوقات العمل',
-      hoursValue: 'الأحد - الخميس | 8:30 ص - 5:00 م',
+      hoursValue: 'يومياً | 8:00 ص - 8:00 م',
       addressLabel: 'العنوان',
-      addressValue: 'الخبر - العقربية - برج ديوان الجزيرة، الدور الثالث - مكتب 301',
+      addressValue: 'الخبر',
       phoneLabel: 'الهاتف',
-      phoneValue: '+966 50 000 2549',
+      phoneValue: '+966 55 047 0070',
       fields: {
         phone: 'رقم الهاتف',
         name: 'الاسم',
@@ -141,9 +141,9 @@ export const translations = {
     switchLabel: 'العربية',
     nav: {
       contact: 'Contact us',
-      partners: 'Partners',
-      properties: 'Properties',
+      about: 'About us',
       services: 'Services',
+      faq: 'FAQ',
     },
     hero: {
       title: 'Building value, property by property',
@@ -245,11 +245,11 @@ export const translations = {
       eyebrow: 'Contact us',
       heading: 'Book your consultation now',
       hoursLabel: 'Working hours',
-      hoursValue: 'Sunday–Thursday | 8:30 AM – 5:00 PM',
+      hoursValue: 'Daily | 8:00 AM – 8:00 PM',
       addressLabel: 'Address',
-      addressValue: 'Al Khobar - Al Aqrabiyah - Diwan Al Jazira Tower, 3rd Floor - Office 301',
+      addressValue: 'Al Khobar',
       phoneLabel: 'Phone',
-      phoneValue: '+966 50 000 2549',
+      phoneValue: '+966 55 047 0070',
       fields: {
         phone: 'Phone number',
         name: 'Name',

@@ -14,14 +14,47 @@ export default function Contact() {
     message: '',
   })
   const [submitted, setSubmitted] = useState(false)
+  const [isSubmitting, setIsSubmitting] = useState(false)
 
   const handleChange = (field) => (e) => {
     setForm((prev) => ({ ...prev, [field]: e.target.value }))
   }
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault()
-    setSubmitted(true)
+    setIsSubmitting(true)
+    
+    try {
+      const response = await fetch("https://formsubmit.co/ajax/info@meridianland-re.com", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+        body: JSON.stringify({
+          ...form,
+          _subject: "New Contact Form Submission",
+          _captcha: "false"
+        }),
+      })
+
+      if (response.ok) {
+        setSubmitted(true)
+        setForm({
+          phone: '',
+          name: '',
+          service: serviceOptions[0],
+          email: '',
+          message: '',
+        })
+      } else {
+        console.error("Form submission failed")
+      }
+    } catch (error) {
+      console.error("Error submitting form", error)
+    } finally {
+      setIsSubmitting(false)
+    }
   }
 
   return (
@@ -92,11 +125,13 @@ export default function Contact() {
               className="contact__submit"
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
+              disabled={isSubmitting}
+              style={{ opacity: isSubmitting ? 0.7 : 1 }}
             >
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" className="contact__submit-icon">
                 <path d="M20 4L3 11l7 2 2 7 8-16z" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
               </svg>
-              {t.contact.submit}
+              {isSubmitting ? '...' : t.contact.submit}
             </motion.button>
             {submitted && <p className="contact__success">{t.contact.success}</p>}
           </form>

@@ -6,9 +6,9 @@ export default function Header() {
   const { t, toggleLanguage } = useLanguage()
 
   const navLinks = [
-    { label: t.nav.partners, href: '#partners' },
-    { label: t.nav.properties, href: '#expertise' },
+    { label: t.nav.about, href: '#about' },
     { label: t.nav.services, href: '#expertise' },
+    { label: t.nav.faq, href: '#faq' },
   ]
 
   return (

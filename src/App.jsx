@@ -21,7 +21,7 @@ export default function App() {
           <Loader key="loader" onComplete={() => setIsLoading(false)} />
         )}
       </AnimatePresence>
-      
+
       {!isLoading && (
         <div className="page">
           <Header />
@@ -30,7 +30,6 @@ export default function App() {
             <About />
             <Expertise />
             <Faq />
-            <Partners />
             <Cta />
             <Contact />
           </main>
