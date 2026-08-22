@@ -32,6 +32,7 @@ export default function App() {
             <Faq />
             <Cta />
             <Contact />
+            <Partners />
           </main>
           <Footer />
         </div>
